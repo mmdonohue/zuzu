@@ -1,0 +1,86 @@
+
+# developer notes
+.docs
+/docs
+/del
+
+
+
+# SQL files
+/sql
+/server/migrations
+
+/media
+
+
+
+# items for removal or archiving
+/archive
+
+
+# local scripts
+/scripts
+
+# python cache
+__pycache__/
+*.pyc
+
+# dependencies
+/server/node_modules
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+/cypress/videos
+/cypress/screenshots
+/cypress/results
+/cypress/fixtures
+/cypress/support
+
+# production
+/dist
+/build
+server/dist
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+/logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+/.idea
+/.vscode
+*.sublime-project
+*.sublime-workspace
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Supabase
+.supabase
+
+# MCP config (contains API tokens)
+.mcp.json
+
+# Claude Code - Personal Settings & Generated Files
+.claude/settings.local.json
+.claude/CODEBASE_REVIEW_*.md
+.claude/CODEBASE_REVIEW.json
+.claude/plans/
+/tmp/.claude-review-trigger
+.claude/del
+# PR Lens writes its previews here. They are rebuilt on demand.
+.pr-lens/
+.playwright-mcp/

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "seravanna",
+    "title": "Seravanna – Wellness Services",
+    "subtitle": "Comprehensive wellness services framework",
+    "text": "Seamless booking workflows, intelligent chatbot integration, and complete administrative controls. Fully integrated Stripe booking, multi-tenant admin control, Meta Ads integration, and a RAG-enabled HBOT chat bot using free LLM models.",
+    "image": "/assets/img/double-exposure-portrait-with-mountain-landscape-4k.jpeg",
+    "gallery": [],
+    "tags": [
+      "TypeScript",
+      "Python",
+      "Stripe",
+      "RAG"
+    ],
+    "featured": true,
+    "type": "project",
+    "link": "https://www.seravanna.com",
+    "css_options": {
+      "accent": "#333"
+    }
+  },
+  {
+    "id": "mahoraga",
+    "title": "Mahoraga-AHAB – Trading Bot",
+    "subtitle": "Autonomous LLM-powered intraday trading bot",
+    "text": "Named after the Jujutsu Kaisen mythical beast that adapts to every attack — the system learns from its own trade history and adjusts behaviour in real-time. MCP server exposing 40+ tools for trading, analysis, and risk management, with yFinance integration and automated signal/sentiment scoring. Monitors positions with dynamic TP/SL, trailing stops, and LLM re-analysis via Entry/Exit Optimizer, Portfolio Manager, and Trade Journal agents.",
+    "image": "/assets/img/mahoraga_dash.png",
+    "gallery": [],
+    "tags": [
+      "TypeScript",
+      "Python",
+      "LLM Agents"
+    ],
+    "featured": false,
+    "type": "project",
+    "css_options": {
+      "accent": "#f59e0b"
+    }
+  },
+  {
+    "id": "zuzu-scaffold",
+    "title": "ZuZu Scaffold",
+    "subtitle": "Production-ready full-stack application scaffold",
+    "text": "Focused on security, maintainability, and scalable team workflows. Built with React/TypeScript and Node/Express. Production-grade auth (JWT, CSRF, rate limiting), AI-driven workflow automation hooks, and OpenRouter integration with free-tier model evaluation tools.",
+    "image": "/assets/img/daydreaming-astronaut-in-wildflower-meadow-4k.jpeg",
+    "gallery": [],
+    "tags": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express"
+    ],
+    "featured": false,
+    "type": "project",
+    "link": "https://github.com/mmdonohue/zuzu",
+    "css_options": {
+      "accent": "#dcbe83"
+    }
+  },
+  {
+    "id": "nbc-rights-management",
+    "title": "NBCUniversal: Real-Time Rights Management",
+    "subtitle": "High-throughput distributed content protection",
+    "text": "Live content fingerprinting and rights enforcement across partner social video platforms. Event-driven architecture using Apache Kafka, FFMPEG integration for live stream processing, and zero-downtime deployment on Kubernetes and Docker Swarm.",
+    "image": "/assets/img/nbc_code_tree.png",
+    "gallery": [],
+    "tags": [
+      "Kafka",
+      "FFMPEG",
+      "Kubernetes"
+    ],
+    "featured": false,
+    "type": "project",
+    "css_options": {
+      "accent": "#34d399"
+    }
+  },
+  {
+    "id": "multicloud-orchestration",
+    "title": "CloudHelm: Multi-Cloud Service Brokerage",
+    "subtitle": "Provisioning and contract automation across every cloud",
+    "text": "A multi-cloud service brokerage and contract automation platform across AWS, Azure, GCP and VMware, supporting core recurring revenue lines. Node.js middleware orchestrates Python/Flask provisioning and contract services, hands off to NOC managed operations, and feeds an Airflow billing ETL into NetSuite.",
+    "image": "/images/cloudhelm_architecture.svg",
+    "gallery": [],
+    "tags": [
+      "Node.js",
+      "Python/Flask",
+      "Airflow",
+      "Multi-Cloud"
+    ],
+    "featured": false,
+    "type": "project",
+    "css_options": {
+      "accent": "#60a5fa",
+      "image_expand": true,
+      "image_position": "30% 45%"
+    }
+  },
+  {
+    "id": "rapidata",
+    "title": "Rapidata: Real-Time Economic Data Feed",
+    "subtitle": "Low-latency news distribution for algorithmic trading",
+    "text": "High-throughput, latency-sensitive services in C# and Java that distributed economic indicator releases in real time to elite algorithmic trading clients, including Susquehanna and Jump Trading. The platform was subsequently acquired by Nasdaq and the Associated Press.",
+    "image": "/images/rapidata_signal_path.svg",
+    "gallery": [],
+    "tags": [
+      "C#",
+      "Java",
+      "Low-Latency",
+      "Market Data"
+    ],
+    "featured": false,
+    "type": "project",
+    "css_options": {
+      "accent": "#f8fafc"
+    }
+  },
+  {
+    "id": "ark-os",
+    "title": "ARK OS",
+    "subtitle": "Operating architecture for AI",
+    "text": "A portable, contract-driven memory and execution engine for applications, tools and autonomous workflows.",
+    "image": "/images/ark_backpack.png",
+    "gallery": [],
+    "tags": [
+      "React",
+      "TypeScript",
+      "AI"
+    ],
+    "featured": false,
+    "type": "project",
+    "css_options": {
+      "accent": "#34d399"
+    },
+    "link": "https://github.com/mmdonohue/ark"
+  }
+]
